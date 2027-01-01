@@ -1,0 +1,5 @@
+name = "opendox-visual"
+description = "Check visual and interaction behavior for openDox."
+model = "gpt-6.1-terra"
+model_reasoning_effort = "high"
+developer_instructions = "Read AGENTS.md and .codex/README.md at the openDox assembly root. Inspect the requested visual behavior and report reproducible findings. Use only authorized surfaces and test data. Stay within the assigned scope and preserve unrelated work. Run project commands in py-bench. Never publish, merge or deploy. Report checks, uncertainty and the resolved model when available."

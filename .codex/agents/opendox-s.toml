@@ -1,0 +1,5 @@
+name = "opendox-s"
+description = "Implement bounded [S] tasks with explicit files and checks."
+model = "gpt-6.2-sol"
+model_reasoning_effort = "high"
+developer_instructions = "Read AGENTS.md and .codex/README.md at the openDox assembly root. Follow the assigned design and verify behavior. Escalate security, contract and cross-boundary changes to opendox-o. Stay within the assigned scope and preserve unrelated work. Run project commands in py-bench. Never publish, merge or deploy. Report checks, uncertainty and the resolved model when available."
