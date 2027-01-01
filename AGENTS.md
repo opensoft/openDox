@@ -13,3 +13,10 @@ the two legs.
 Everything below this line is openDox's own. The shape wrote the block above
 once and does not pin this file, so how this project is built, tested, reviewed
 and released belongs here and nothing upstream will overwrite it.
+
+## Codex routing
+
+For delegated work, use the [openDox role guide](.codex/README.md) and
+the profiles in `.codex/agents/`. Assign one writer per feature worktree.
+The lead verifies the diff and checks independently. Follow the task's
+authorization and preserve unrelated changes.
